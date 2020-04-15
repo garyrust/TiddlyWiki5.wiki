@@ -1,3 +1,3 @@
 Welcome to the TiddlyWiki5 wiki!
-
-https://garyrust.github.io/
+1. https://garyrust.github.io/TiddlyWiki5/
+1. https://garyrust.github.io/
